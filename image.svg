@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8" ?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="100%" version="1.1" viewBox="-1 0 34 2" width="100%">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="100%" version="1.1" viewBox="-1 0 32 2" width="100%">
   <defs/>
-  <rect fill="#eee" height="2" width="34" x="-1" y="0"/>
-  <g fill="#80ffcc" stroke="#222" stroke-opacity="1" stroke-width="0.05">
+  <rect fill="#eee" height="2" width="32" x="-1" y="0"/>
+  <g fill="#9cb29e" stroke="#000" stroke-opacity="1" stroke-width="0.05">
     <rect height="1" transform="rotate(0 0.5 1)" width="1" x="0" y="0.5"/>
     <rect height="1" transform="rotate(1 1.5 1)" width="1" x="1" y="0.5"/>
     <rect height="1" transform="rotate(2 2.5 1)" width="1" x="2" y="0.5"/>
@@ -20,19 +20,17 @@
     <rect height="1" transform="rotate(16 16.5 1)" width="1" x="16" y="0.5"/>
     <rect height="1" transform="rotate(17 17.5 1)" width="1" x="17" y="0.5"/>
     <rect height="1" transform="rotate(18 18.5 1)" width="1" x="18" y="0.5"/>
-    <rect height="1" transform="rotate(19 19.5 1)" width="1" x="19" y="0.5"/>
     <rect height="1" transform="rotate(20 20.5 1)" width="1" x="20" y="0.5"/>
-    <rect height="1" transform="rotate(22 22.5 1)" width="1" x="22" y="0.5"/>
+    <rect height="1" transform="rotate(21 21.5 1)" width="1" x="21" y="0.5"/>
     <rect height="1" transform="rotate(23 23.5 1)" width="1" x="23" y="0.5"/>
+    <rect height="1" transform="rotate(24 24.5 1)" width="1" x="24" y="0.5"/>
     <rect height="1" transform="rotate(25 25.5 1)" width="1" x="25" y="0.5"/>
     <rect height="1" transform="rotate(26 26.5 1)" width="1" x="26" y="0.5"/>
     <rect height="1" transform="rotate(27 27.5 1)" width="1" x="27" y="0.5"/>
     <rect height="1" transform="rotate(28 28.5 1)" width="1" x="28" y="0.5"/>
     <rect height="1" transform="rotate(29 29.5 1)" width="1" x="29" y="0.5"/>
-    <rect height="1" transform="rotate(30 30.5 1)" width="1" x="30" y="0.5"/>
-    <rect height="1" transform="rotate(31 31.5 1)" width="1" x="31" y="0.5"/>
   </g>
-  <g fill="#222" font-family="sans-serif" font-size="0.67" text-anchor="middle">
+  <g fill="#000" font-family="sans-serif" font-size="0.67" text-anchor="middle">
     <text alignment-baseline="middle" x="0.5" y="1">I</text>
     <text alignment-baseline="middle" x="1.5" y="1">T</text>
     <text alignment-baseline="middle" x="2.5" y="1">'</text>
@@ -45,55 +43,51 @@
     <text alignment-baseline="middle" x="9.5" y="1">A</text>
     <text alignment-baseline="middle" x="10.5" y="1">Y</text>
     <text alignment-baseline="middle" x="11.5" y="1"> </text>
-    <text alignment-baseline="middle" x="12.5" y="1">A</text>
-    <text alignment-baseline="middle" x="13.5" y="1">F</text>
-    <text alignment-baseline="middle" x="14.5" y="1">T</text>
-    <text alignment-baseline="middle" x="15.5" y="1">E</text>
-    <text alignment-baseline="middle" x="16.5" y="1">R</text>
+    <text alignment-baseline="middle" x="12.5" y="1">E</text>
+    <text alignment-baseline="middle" x="13.5" y="1">V</text>
+    <text alignment-baseline="middle" x="14.5" y="1">E</text>
+    <text alignment-baseline="middle" x="15.5" y="1">N</text>
+    <text alignment-baseline="middle" x="16.5" y="1">I</text>
     <text alignment-baseline="middle" x="17.5" y="1">N</text>
-    <text alignment-baseline="middle" x="18.5" y="1">O</text>
-    <text alignment-baseline="middle" x="19.5" y="1">O</text>
-    <text alignment-baseline="middle" x="20.5" y="1">N</text>
-    <text alignment-baseline="middle" x="21.5" y="1"> </text>
-    <text alignment-baseline="middle" x="22.5" y="1">I</text>
-    <text alignment-baseline="middle" x="23.5" y="1">N</text>
-    <text alignment-baseline="middle" x="24.5" y="1"> </text>
-    <text alignment-baseline="middle" x="25.5" y="1">C</text>
-    <text alignment-baseline="middle" x="26.5" y="1">H</text>
-    <text alignment-baseline="middle" x="27.5" y="1">I</text>
-    <text alignment-baseline="middle" x="28.5" y="1">C</text>
-    <text alignment-baseline="middle" x="29.5" y="1">A</text>
-    <text alignment-baseline="middle" x="30.5" y="1">G</text>
-    <text alignment-baseline="middle" x="31.5" y="1">O</text>
+    <text alignment-baseline="middle" x="18.5" y="1">G</text>
+    <text alignment-baseline="middle" x="19.5" y="1"> </text>
+    <text alignment-baseline="middle" x="20.5" y="1">I</text>
+    <text alignment-baseline="middle" x="21.5" y="1">N</text>
+    <text alignment-baseline="middle" x="22.5" y="1"> </text>
+    <text alignment-baseline="middle" x="23.5" y="1">C</text>
+    <text alignment-baseline="middle" x="24.5" y="1">H</text>
+    <text alignment-baseline="middle" x="25.5" y="1">I</text>
+    <text alignment-baseline="middle" x="26.5" y="1">C</text>
+    <text alignment-baseline="middle" x="27.5" y="1">A</text>
+    <text alignment-baseline="middle" x="28.5" y="1">G</text>
+    <text alignment-baseline="middle" x="29.5" y="1">O</text>
   </g>
-  <g fill="none" stroke="#222" stroke-opacity="1" stroke-width="0.05">
+  <g fill="none" stroke="#000" stroke-opacity="1" stroke-width="0.05">
     <rect height="1" transform="rotate(0.0 0.5 1)" width="1" x="0" y="0.5"/>
-    <rect height="1" transform="rotate(1.6475765893158179 1.5 1)" width="1" x="1" y="0.5"/>
-    <rect height="1" transform="rotate(3.4229239590396414 2.5 1)" width="1" x="2" y="0.5"/>
-    <rect height="1" transform="rotate(4.512936585167513 3.5 1)" width="1" x="3" y="0.5"/>
-    <rect height="1" transform="rotate(7.855008291475319 5.5 1)" width="1" x="5" y="0.5"/>
-    <rect height="1" transform="rotate(9.895281113708414 6.5 1)" width="1" x="6" y="0.5"/>
-    <rect height="1" transform="rotate(9.370743610318295 7.5 1)" width="1" x="7" y="0.5"/>
-    <rect height="1" transform="rotate(12.49267264060273 8.5 1)" width="1" x="8" y="0.5"/>
-    <rect height="1" transform="rotate(16.746485236604226 9.5 1)" width="1" x="9" y="0.5"/>
-    <rect height="1" transform="rotate(11.464865730493226 10.5 1)" width="1" x="10" y="0.5"/>
-    <rect height="1" transform="rotate(19.8851845086571 12.5 1)" width="1" x="12" y="0.5"/>
-    <rect height="1" transform="rotate(21.17314708473322 13.5 1)" width="1" x="13" y="0.5"/>
-    <rect height="1" transform="rotate(17.118157329357047 14.5 1)" width="1" x="14" y="0.5"/>
-    <rect height="1" transform="rotate(18.355125339164918 15.5 1)" width="1" x="15" y="0.5"/>
-    <rect height="1" transform="rotate(29.711086688336174 16.5 1)" width="1" x="16" y="0.5"/>
-    <rect height="1" transform="rotate(31.857898970529835 17.5 1)" width="1" x="17" y="0.5"/>
-    <rect height="1" transform="rotate(29.003126066546248 18.5 1)" width="1" x="18" y="0.5"/>
-    <rect height="1" transform="rotate(20.58965083465886 19.5 1)" width="1" x="19" y="0.5"/>
-    <rect height="1" transform="rotate(36.000987406828166 20.5 1)" width="1" x="20" y="0.5"/>
-    <rect height="1" transform="rotate(42.06880003447938 22.5 1)" width="1" x="22" y="0.5"/>
-    <rect height="1" transform="rotate(32.96353505122749 23.5 1)" width="1" x="23" y="0.5"/>
-    <rect height="1" transform="rotate(46.633301212545206 25.5 1)" width="1" x="25" y="0.5"/>
-    <rect height="1" transform="rotate(40.242028879982996 26.5 1)" width="1" x="26" y="0.5"/>
-    <rect height="1" transform="rotate(37.17507132648186 27.5 1)" width="1" x="27" y="0.5"/>
-    <rect height="1" transform="rotate(41.957235132057995 28.5 1)" width="1" x="28" y="0.5"/>
-    <rect height="1" transform="rotate(54.06150560361543 29.5 1)" width="1" x="29" y="0.5"/>
-    <rect height="1" transform="rotate(41.26129995771643 30.5 1)" width="1" x="30" y="0.5"/>
-    <rect height="1" transform="rotate(38.16223185207705 31.5 1)" width="1" x="31" y="0.5"/>
+    <rect height="1" transform="rotate(1.458470090907638 1.5 1)" width="1" x="1" y="0.5"/>
+    <rect height="1" transform="rotate(2.862641980259835 2.5 1)" width="1" x="2" y="0.5"/>
+    <rect height="1" transform="rotate(3.677297244755191 3.5 1)" width="1" x="3" y="0.5"/>
+    <rect height="1" transform="rotate(5.030020409066392 5.5 1)" width="1" x="5" y="0.5"/>
+    <rect height="1" transform="rotate(6.138685496402889 6.5 1)" width="1" x="6" y="0.5"/>
+    <rect height="1" transform="rotate(13.274619020640056 7.5 1)" width="1" x="7" y="0.5"/>
+    <rect height="1" transform="rotate(9.528577572147022 8.5 1)" width="1" x="8" y="0.5"/>
+    <rect height="1" transform="rotate(16.498986753254062 9.5 1)" width="1" x="9" y="0.5"/>
+    <rect height="1" transform="rotate(13.619114686668246 10.5 1)" width="1" x="10" y="0.5"/>
+    <rect height="1" transform="rotate(12.380402015866027 12.5 1)" width="1" x="12" y="0.5"/>
+    <rect height="1" transform="rotate(18.25133551544106 13.5 1)" width="1" x="13" y="0.5"/>
+    <rect height="1" transform="rotate(16.178975569298863 14.5 1)" width="1" x="14" y="0.5"/>
+    <rect height="1" transform="rotate(22.18169119736757 15.5 1)" width="1" x="15" y="0.5"/>
+    <rect height="1" transform="rotate(25.486999245739064 16.5 1)" width="1" x="16" y="0.5"/>
+    <rect height="1" transform="rotate(27.81148562409509 17.5 1)" width="1" x="17" y="0.5"/>
+    <rect height="1" transform="rotate(26.783855766827244 18.5 1)" width="1" x="18" y="0.5"/>
+    <rect height="1" transform="rotate(21.53061943686413 20.5 1)" width="1" x="20" y="0.5"/>
+    <rect height="1" transform="rotate(31.032141781041812 21.5 1)" width="1" x="21" y="0.5"/>
+    <rect height="1" transform="rotate(41.61692904733045 23.5 1)" width="1" x="23" y="0.5"/>
+    <rect height="1" transform="rotate(41.2138950277389 24.5 1)" width="1" x="24" y="0.5"/>
+    <rect height="1" transform="rotate(47.27506303718827 25.5 1)" width="1" x="25" y="0.5"/>
+    <rect height="1" transform="rotate(31.685815146119143 26.5 1)" width="1" x="26" y="0.5"/>
+    <rect height="1" transform="rotate(46.75166167323374 27.5 1)" width="1" x="27" y="0.5"/>
+    <rect height="1" transform="rotate(43.24481512899518 28.5 1)" width="1" x="28" y="0.5"/>
+    <rect height="1" transform="rotate(56.539431469445894 29.5 1)" width="1" x="29" y="0.5"/>
   </g>
 </svg>
